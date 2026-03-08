@@ -1,3 +1,4 @@
+# Introduction 
 `Endpoints` during the development phases keep changing continuously, and when several team members are working together, it gets tough to keep track of changes. This naturally introduces team coordination issues because changing a single key can break all the dependent microservices. 
 
 Designing endpoints well in advance is generally not possible, and prevents continuous iterations, as systems keep evolving over time. Accumulating complexity can be refactored, but not necessarily completely eliminated with a strict design in place. Flexibility to modify endpoint data accelerates the overall development process. 
@@ -5,7 +6,7 @@ Designing endpoints well in advance is generally not possible, and prevents cont
 An often overlooked piece of information is `endpoints` often have multiple pairs of requests and responses associated with it. This implies, all the allowed pairs per endpoint be stored, and documented, which often is not the case. 
 
 
-###Issue with Endpoint IO
+# Issue with Endpoint IO
 Endpoint IO refers to the request / response pairs bound to a specific endpoint. Be it `( dev, prod, test )`, developers write logic where, the key from the payload if different leads to a different response. 
 
 Consider a simple endpoint `/my/test/`
@@ -48,7 +49,7 @@ This is where EDMS comes to the rescue. It's designed to streamline the followin
 * _versioning endpoint data_, where data is stored in a repo and devs can quickly cross check or make changes with the benefits of version control
 
 
-## Solution
+# Solution
 * Endpoints are stored against all valid pairs of (requests, responses) as JSON files
 * Auto generating table containing endpoint meta-data
 * Create docs, and share in your repos enabling versioning of endpoint data
