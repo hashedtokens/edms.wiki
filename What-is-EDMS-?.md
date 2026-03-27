@@ -45,7 +45,7 @@ dev-D:server-1(test): logic(/my/test) - request-1, response-1
 
 This is where EDMS comes to the rescue. It's designed to streamline the following
 * _team coordination_ where endpoints keep rapidly evolving, but devs stays upto date
-* _request / response sets_ bound to a specific endpoint, whenever a new variant shows up
+* _request / response pairs_ bound to a specific endpoint, whenever a new variant shows up
 * _versioning endpoint data_, where data is stored in a repo and devs can quickly cross check or make changes with the benefits of version control
 
 
