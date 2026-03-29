@@ -8,7 +8,7 @@ It's a string that's similar to a directory path as given in the examples below
 ```
 
 # Request (Q)
-The data that's send as a payload in the request when somebody calls an endpoint as given in the example below
+The data that's `sent` as a payload in the request when somebody calls an endpoint as given in the example below
 ```json
 ```
 
