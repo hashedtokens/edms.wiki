@@ -13,7 +13,7 @@ The data that's `sent` as a payload in the request when somebody calls an endpoi
 ```
 
 
-# Response (S)
+# Response (P)
 The data that's `received` as a payload in the response when endpoint processing is completed as given in the example below
 ```json
 ```
