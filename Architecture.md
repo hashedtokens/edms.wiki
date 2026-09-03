@@ -8,4 +8,8 @@ The core ideas behind the logic are as follows:
 
 * **`RWR Algorithm`** ensures that frontend and backend ops are maximally asynchronous i.e. without blocking each other. RWR should be expanded to R1-W-R2, where R stands for REST API call, and W for Websocket. In this particular system, Webserver is always on acting like a communication pipeline for triggers and not for payload delivery. 
 
+   * R1 - REST API call made by the UI, received by Webserver
+   * W - Websocket serving as a trigger for mainly notification purposes
+   * R2 - REST API call after W trigger codes
+
 * **`SQlite DB`** is used for for indexing purposes and meta-data of the EIDs as it natively offers query interface. 
