@@ -18,6 +18,6 @@ EDMS is aimed to process lots of EQP data and to prevent the UI from waiting. Us
 
 * **`SQlite DB`** is used for for indexing purposes and meta-data of the EIDs as it natively offers query interface. 
 
-* **`Flattened EQP Data`** is how we store the data associated per endpoints. This meta data from these lists are organized inside SQlite tables. This information is loaded in the UI and updated according to the operations issued by the user
+* **`Flattened Global EQP Data`** is how we store the data associated per endpoints. _Flattened_ here means, we keep a simple list of all endpoints in one place for all the Views. Meta-data from these lists are organized inside SQlite tables. This information is loaded in the UI and updated according to the operations issued by the user. 
 
 * **`Maximum Asynchronicity: Frontend / Backend`** ensures that UI states can be different even if open in multiple tabs. User receives notifications to apply an in-page refresh manually, and kept aware of how many updates happened on a per View basis. Frontend and Backend do their ops completely asynchronously. 
