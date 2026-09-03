@@ -1,4 +1,5 @@
 # Block diagram
+![alt](url)
 
 # Application Logic 
 The core ideas behind the logic are as follows:
