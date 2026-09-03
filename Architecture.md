@@ -1,5 +1,5 @@
 # Block diagram
-![alt](url)
+![block-diagram](https://github.com/hashedtokens/edms/blob/tmp/images/architecture.png)
 
 # Application Logic 
 The core ideas behind the logic are as follows:
