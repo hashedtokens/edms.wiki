@@ -1,6 +1,10 @@
 # Block diagram
 ![block-diagram](https://github.com/hashedtokens/edms/blob/tmp/images/architecture.png)
 
+* **`Webserver`** acts like a middle man, talks to UI and delegates the payload via IPC to compute. It doesn't do any db ops
+* **`Compute`** is where most of the heavy weight lifting is done. It connects back to the webserver to deliver notification based on the status of a task. It's spawns processes for performing db and on-disk ops
+* **`Storage Schemas`**, flat EQP data and SQlite files for meta-data are kept in the corresponding folders
+
 # Application Logic 
 In most of the light weight apps, one tends to use a DB call inside the endpoint handler which is fine; so long as the logic involving db transaction and the processing logic is not compute heavy i.e. the UI making the call not have to wait for a long time. In applications where we aim for the following features as given below, we need to rethink before we even get started
 * `scalability` - serving a lot of something, like lots of users or lots of transactions.  
