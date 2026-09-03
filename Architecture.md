@@ -1,7 +1,10 @@
 # Block diagram
 
 # Application Logic 
-The core ideas behind the logic are as follows
-* **`Pass-Through Handler`** which delegates the computationally intensive workloads to a different _process_ without blocking the endpoint execution inside the webserver. The process is no longer linked to the webserver anymore, and the payload is handed over through IPC from the webserver's request. 
+The core ideas behind the logic are as follows:
+* **`Pass-Through Handler`** which delegates the computationally intensive workloads to a different _process_ without blocking the endpoint execution inside the webserver. The process is no longer linked to the webserver anymore, and the payload is handed over through IPC with any modifications from the webserver's request. Hence, a lot of child processes are launched as more requests as a function of requests without blocking anything. 
+
 
 * **`RWR Algorithm`** ensures that frontend and backend ops are maximally asynchronous i.e. without blocking each other. RWR should be expanded to R1-W-R2, where R stands for REST API call, and W for Websocket. In this particular system, Webserver is always on acting like a communication pipeline for triggers and not for payload delivery. 
+
+* **`SQlite DB`** is used for for indexing purposes and meta-data of the EIDs as it natively offers query interface. 
