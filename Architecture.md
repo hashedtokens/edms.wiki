@@ -2,7 +2,7 @@
 ![block-diagram](https://github.com/hashedtokens/edms/blob/tmp/images/architecture.png)
 
 # Application Logic 
-The core ideas behind the logic are as follows:
+The core ideas used in building EDMS are as follows:
 * **`Pass-Through Handler`** which delegates the computationally intensive workloads to a different _process_ without blocking the endpoint execution inside the webserver. The process is no longer linked to the webserver anymore, and the payload is handed over through IPC with any modifications from the webserver's request. Hence, a lot of child processes are launched as more requests as a function of requests without blocking anything. 
 
 
