@@ -1,5 +1,3 @@
-# Storage Model
-
 Data is primarily stored in `SQLite Db` and `on-disk`. The model we adopted is that of an aggregated, flattened storage which in turn are organized into collections. EQP data is stored in EID folders in two directories
 * History : all data one gets to Test is maintained here 
 * Saved : which the user wants to save are kept in the central storage
