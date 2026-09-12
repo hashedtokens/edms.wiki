@@ -18,7 +18,7 @@ _E123_,and _E345_ have same endpoint string, but different QP, headers or both. 
 
 ## Data Backup (EDMS Application)
 It's always possible that user may run into situations where it's important to copy the entire data to a different instance of EDMS application. For eg, 
-* OS reinstall or disk is partially accessible
+* OS reinstall or corrupted disk is partially accessible, recovered EDMS data has to be moved
 * `insufficient storage`, where user has to move the data to a different location
 * `copy` the data to EDMS application on a different device
 * `synchronize` the data on multiple devices 
