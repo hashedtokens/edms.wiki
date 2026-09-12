@@ -14,4 +14,4 @@ E123: /some/random/endpoint, QP,header:5
 E345: /some/random/endpoint, QP,headers:3
 ```
 
-E123,and E345 have same endpoint string, but different QP or headers. This is necessary because in organizations one can have different servers doing the same thing for different purposes, hitting the endpoints through different subdomains. like `auth.company.com` and `data.security.com`. Hence, one can repurpose the endpoints for a variety of use cases
+_E123_,and _E345_ have same endpoint string, but different QP, headers or both. This is necessary because in organizations one can have different servers need the same endpoint string routed for different purposes. For eg, hitting the endpoints through different subdomains, like `E123: auth.company.com` and `E345, data.company.com`. This kind of flattened storage model enables one to repurpose the endpoints for a variety of use cases. 
