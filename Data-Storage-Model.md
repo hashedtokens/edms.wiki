@@ -2,8 +2,8 @@ Data is primarily stored in `SQLite Db` and `folders on-disk`. The model we adop
 * **History** : all data one gets to Test is maintained here in corresponding per EQP folder
 * **Saved** : which the user wants to save are kept in the central storage
 
-## Limits 
-There's `no storage limit` to how much one would like to have in their EDMS application. It's limited to user's file system provided limits. 
+## Storage Limits 
+**`No limit`** on how much one would like to have in their EDMS application. It's limited to user's file system capacity. 
 
 ## Collections 
 A set of SQLite Dbs where the EID information is indexed, but not stored. The actual data is stored on disk in `globalEQPData`. This implies, we keep only one copy of EQP on the disk. One should however remember that duplicate EQP data is always a possibility. The following example illustrates the idea
