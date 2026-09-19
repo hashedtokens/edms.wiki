@@ -6,8 +6,8 @@ Designing endpoints well in advance is generally not possible, and prevents cont
 An often overlooked piece of information is `endpoints` often have multiple pairs of requests and responses associated with it. This implies, all the allowed pairs per endpoint be stored, and documented, which often is not the case. 
 
 
-# Endpoint IO Issues
-`Endpoint IO` refers to the request / response pairs bound to a specific endpoint. Be it `( dev, prod, test )`, developers write logic where, the key from the payload if different leads to a different response. 
+# Endpoint QP Issues
+`Endpoint QP` refers to the `request(Q) / response(P) pairs` bound to a specific endpoint. Be it `( dev, prod, test )`, developers write logic where, the `key` from the payload if different leads to a different response. 
 
 Consider a simple endpoint `/my/test/`
 ```json
