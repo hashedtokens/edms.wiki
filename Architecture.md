@@ -6,7 +6,7 @@
 * **`Storage Schemas`**, flat EQP data and SQlite files for meta-data are kept in the corresponding folders
 
 # Application Logic 
-In most of the light weight apps, one tends to use a DB call inside the endpoint handler which is fine; so long as the logic involving db transaction and the processing logic is not compute heavy i.e. the UI making the call not have to wait for a long time. In applications where we aim for the following features as given below, we need to rethink before we even get started
+In most of the light weight apps, one tends to use a DB call inside the endpoint handler; which is fine so long as the logic involving db transaction and the processing logic is not compute heavy i.e. the UI making the call not have to wait for a long time. In applications where we aim for the following features as given below, we need to rethink before we even get started
 * `scalability` - serving a lot of something, like lots of users or lots of transactions.  
 * `compute intensive` - there's some inherent need for latency intensive compute operation, like multiple db calls and aggregation. 
 
