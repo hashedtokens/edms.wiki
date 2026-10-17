@@ -1,3 +1,5 @@
+![alt](https://github.com/hashedtokens/edms/blob/tmp/images/data-storage-model.png)
+
 Data is primarily stored in `SQLite Db` and `folders on-disk`. The model we adopted is that of an aggregated, flattened storage which in turn are organized into collections. EQP data is stored in EID folders in two directories
 * **History** : all data one gets to Test is maintained here in corresponding per EQP folder (retention period of 30 days on a rolling basis)
 * **Saved** : which the user wants to save are kept in the central storage (permanently stored unless user decides to delete)
