@@ -8,6 +8,6 @@ It has the following entries in the Menu bar segmented by their functionality
 * **Web View** : Hosting endpoint data plays an important role in sharing endpoints with the public or even within an organization
 * **Import/Export** : EDMS data can be taken out or imported from elsewhere to be added into another EDMS instance. 
 
-# Common components
+## Common components
 Most of the data in EDMS is stored in a Tables in each of the Views. The options to manage them are also very much similar
 
