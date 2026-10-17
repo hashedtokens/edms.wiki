@@ -3,11 +3,11 @@ In this Wiki, the functional aspects of the UI are explained. EDMS is meant for 
 It has the following entries in the Menu bar segmented by their functionality
 
 * **Test View** : API or Endpoint testing related things are done in this view 
-* **Collections** : Endpoints are grouped into various collections, similar to folders. Additionally Tags are also added per collection providing an additional dimension to the overall organization
-* **Repo View**  : Git friendly data is generated from collections go into this place. 
-* **Web View** : Hosting endpoint data plays an important role in sharing endpoints with the public or even within an organization
+* **Collections** : Endpoints are grouped into various collections, similar to folders. Additionally Tags can also be added per collection providing an additional dimension to the overall organization of EQP data. 
+* **Repo View**  : Git friendly data is generated from collections are indexed here. One has to apply Takeout option to make them ready for a repository. 
+* **Web View** : Hosting endpoint data plays an important role in sharing EQP data with the public or even between teams internal to an organization
 * **Import/Export** : EDMS data can be taken out or imported from elsewhere to be added into another EDMS instance. 
 
 ## Common functionality
-Most of the data in EDMS is stored in a Tables in each of the Views. The options to manage them are also very much similar
+Most of the data in EDMS is stored in a Tables in each of the Views. The options to manage them are also very much similar. Most of the data for views are generated from Collections. EDMS is also flexible enough to do it from other Views into Collections as well. 
 
