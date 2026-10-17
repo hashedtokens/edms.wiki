@@ -14,7 +14,7 @@ Most of the data in EDMS is shown as a paginated Tables in each of the Views. Th
 **Tags** - one of the core feature of the EDMS and is part of all the List Views. 
 
 Ops like `Adding, Deleting, Merging` can be done at two levels via _Tags_
-*_EQP Tags_ - data associated with several tags can be combined by filtering out the tags
-*_List Level Tags_ - higher level lists containing EQP data within them 
+* _EQP Tags_ - data associated with several tags can be combined by filtering out the tags
+* _List Level Tags_ - higher level lists containing EQP data within them 
 
 
