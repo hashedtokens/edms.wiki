@@ -11,3 +11,10 @@ It has the following entries in the Menu bar segmented by their functionality
 ## Common functionality
 Most of the data in EDMS is shown as a paginated Tables in each of the Views. The options to manage the rows and columns per Table are also very much similar. Most of the data for views are generated from Collections. EDMS is also flexible enough to do it from other List based Views into Collections as well. 
 
+**Tags** - one of the core feature of the EDMS and is part of all the List Views. 
+
+Ops like `Adding, Deleting, Merging` can be done at two levels via _Tags_
+(1)_EQP Tags_ - data associated with several tags can be combined by filtering out the tags
+(2)_List Level Tags_ - higher level lists containing EQP data within them 
+
+
