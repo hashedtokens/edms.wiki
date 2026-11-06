@@ -1,4 +1,6 @@
-Let's you test your APIs and save the endpoints so that you can browse directly via EDMS UI
+Let's you test your APIs and save the endpoints so that you can do the following:
+* Migrate your APIs into EDMS easily
+* Browse directly via EDMS UI
 
 ## Using the EDMS API
 
