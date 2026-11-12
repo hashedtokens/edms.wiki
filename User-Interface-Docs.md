@@ -9,7 +9,7 @@ It has the following entries in the Menu bar segmented by their functionality
 * **Import/Export** : EDMS data can be taken out or imported from elsewhere to be added into another EDMS instance. 
 
 ### Takeout vs Import/Export
-Simply put, the data formats are different. The data generated via `takeout` is ready to be used for Web hosting and Git Repository purposes. But, `import/export` data is for another EDMS instance. So, they can be converted into _Collections_ if need be. 
+Simply put, the data formats are different. The data generated via `takeout` is ready to be used for Web hosting and Git Repository purposes. It's a one way operation. But, `import/export` data is for another EDMS instance. So, they can be converted into _Collections_ if need be. 
 
 ## Common functionality
 Most of the data in EDMS is shown as a paginated Tables in each of the Views. The options to manage the rows and columns per Table are also very much similar. Most of the data for views are generated from Collections. EDMS is also flexible enough to do it from other List based Views into Collections as well. 
