@@ -1,6 +1,6 @@
-In this Wiki, the functional aspects of the UI are explained. EDMS is meant for storing, sharing, versioning, and indexing the endpoints. The UI is very much in line with the overall objective
+In this Wiki, the functional aspects of the UI are explained. EDMS is meant for storing, sharing, versioning, and indexing the endpoints. The UI is very much in line with the overall objective.
 
-It has the following entries in the Menu bar segmented by their functionality
+It has the following entries in the Menu bar segmented by their functionality. _View_ refers to the UI under a specific menu bar entry. 
 
 * **Test View** : API or Endpoint testing related things are done in this view 
 * **Collections** : Endpoints are grouped into various collections, similar to folders. Additionally Tags can also be added per collection providing an additional dimension to the overall organization of EQP data. 
