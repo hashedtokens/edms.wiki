@@ -7,6 +7,10 @@ EDMS helps you do `magic` with your endpoints. In this page we'll discuss all th
 It's abbreviated this way because, every endpoint is linked to multiple QP pairs
 
 ***
+#### Is there any limit to the amount of EQP data that EDMS can handle ?
+No, you can save as much as your storage device permits. 
+
+***
 
 #### Is RepoView Takeout specific to a Git repository service provider ?
 Nope, the data is created such that it's easy to be handled by any Git service. 
