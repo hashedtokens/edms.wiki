@@ -12,7 +12,7 @@ No, you can save as much as your storage device permits.
 
 ***
 
-#### Is RepoView Takeout specific to a Git repository service provider ?
+#### Is `RepoView Takeout` specific to a Git repository service provider ?
 Nope, the data is created such that it's easy to be handled by any Git service. 
 
 ***
