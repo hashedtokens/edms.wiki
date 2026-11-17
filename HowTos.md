@@ -5,7 +5,7 @@ Yes, simply use EDMS API. It automates your testing or data collection pipeline 
 
 ***
 
-#### What is EDMS API and RepoView Takeout ?
+#### What is `EDMS API` and `RepoView Takeout` ?
 This is one of the superpowers of EDMS. It helps you move data from EDMS into any repository you like. 
 
 ***
