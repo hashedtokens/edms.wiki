@@ -1,7 +1,7 @@
 EDMS helps you do `magic` with your endpoints. In this page we'll discuss all the possibilities through which EQP related tasks become significantly simplified. 
 
 #### Can I migrate my endpoints from elsewhere into EDMS ?
-Yes, simply use EDMS API. It automates your testing or data collection pipeline from anywhere into EDMS. 
+Yes, simply use `EDMS API`. It automates your testing or data collection pipeline from anywhere into EDMS. 
 
 ***
 
