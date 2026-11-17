@@ -8,6 +8,15 @@ EDMS helps you do `magic` with your endpoints. In this page we'll discuss all th
 It's abbreviated this way because, every endpoint is linked to multiple QP pairs
 
 ***
+#### Can I create `Collections` from other datasets like `RepoView` or `WebView` ?
+Yes, perfectly possible. Everything can be moved in or out of Collections except for `Takeouts`
+
+
+***
+#### What's the purpose of `Collections` ?
+Collections is equivalent to EQP data in a Group or like that of a Folder. This is the central EQP data store from where one can perform other operations. 
+
+***
 #### What is `multiple EQP data` ?
 This is one of the core purposes for creating EDMS. A good example can illustrate the point better. Say, a user hits a `/login` endpoint. It can give different responses and take different inputs depending on who is signing in. It implies, the Request, and Response for the very same endpoint per CRUD operation is different. 
 
