@@ -8,6 +8,10 @@ EDMS helps you do `magic` with your endpoints. In this page we'll discuss all th
 It's abbreviated this way because, every endpoint is linked to multiple QP pairs
 
 ***
+#### Can I deploy EDMS on the cloud as opposed to running locally ?
+Yes, EDMS runs via containers. Should you have a cloud instance, just run the containers. Make sure to authorize the access through your machine
+
+***
 #### Can I create `Collections` from other datasets like `RepoView` or `WebView` ?
 Yes, perfectly possible. Everything can be moved in or out of Collections except for `Takeouts`
 
