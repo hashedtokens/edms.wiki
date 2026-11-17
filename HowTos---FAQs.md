@@ -67,3 +67,7 @@ It can be some data that the application needs during run-time.
 ***
 #### Is it possible to store `Mock EQP data` into EDMS ?
 Yes, you have to use `EDMS API` via collections endpoint. Natively EDMS UI doesn't support this feature. 
+
+***
+#### How different is `TestView` from `EDMS API` ?
+TestView is more for developers wanting to use UI for doing the API test. EDMS API is aimed for backend developers and for bulk automation. The latter is more advanced than the former. 
