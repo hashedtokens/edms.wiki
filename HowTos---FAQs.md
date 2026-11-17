@@ -23,5 +23,5 @@ Since `backup` is nothing more than copying the directory to another EDMS instan
 
 
 ***
-#### What kind of EDMS data is stored in container ?
+#### What kind of EDMS data is stored in running containers ?
 It can be some data that the application needs during run-time. 
