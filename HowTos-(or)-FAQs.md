@@ -8,6 +8,15 @@ EDMS helps you do `magic` with your endpoints. In this page we'll discuss all th
 It's abbreviated this way because, every endpoint is linked to multiple QP pairs
 
 ***
+#### What is `Merging Ops` ?
+Merging is the process of combining multiple datasets under a specific tag or a label of a particular row. It's a nearly similar and generic operation across `Collections`, `RepoView`, and `WebView`. 
+
+***
+#### What is `Tag Level Merging` ?
+Every row in any list view can have arbitrary number of tags linked to it. Users can simply click on the rows of their interest and apply Tag Merging. It combines the underlying data
+
+
+***
 #### Can I deploy EDMS on the cloud as opposed to running locally ?
 Yes, EDMS runs via containers. Should you have a cloud instance, just run the containers. Make sure to authorize the access through your machine
 
