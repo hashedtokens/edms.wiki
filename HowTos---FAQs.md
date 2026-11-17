@@ -1,5 +1,13 @@
 EDMS helps you do `magic` with your endpoints. In this page we'll discuss all the possibilities through which EQP related tasks become significantly simplified. 
 
+#### What is the expansion for `EQP` ?
+* `E`: Endpoint
+* `Q`: ReQuest, 
+* `P`: ResPonse. 
+It's abbreviated this way because, every endpoint is linked to multiple QP pairs
+
+***
+
 #### Can I migrate my endpoints from elsewhere into EDMS ?
 Yes, simply use `EDMS API`. It automates your testing or data collection pipeline from anywhere into EDMS. 
 
@@ -25,3 +33,7 @@ Since `backup` is nothing more than copying the directory connected to the runni
 ***
 #### What kind of EDMS data is stored in running containers ?
 It can be some data that the application needs during run-time. 
+
+***
+#### Is it possible to store `Mock EQP data` into EDMS ?
+Yes, you have to use `EDMS API` via collections endpoint. Natively EDMS UI doesn't support this feature. 
