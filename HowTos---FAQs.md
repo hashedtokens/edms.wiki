@@ -8,12 +8,17 @@ It's abbreviated this way because, every endpoint is linked to multiple QP pairs
 
 ***
 
+#### Is RepoView Takeout specific to a Git repository service provider ?
+Nope, the data is created such that it's easy to be handled by any Git service. 
+
+***
+
 #### Can I migrate my endpoints from elsewhere into EDMS ?
 Yes, simply use `EDMS API`. It automates your testing or data collection pipeline from anywhere into EDMS. 
 
 ***
 
-#### How to create `EQP data` to be pushed to Git repos ?
+#### How to create `EQP data` for Git repos ?
 * Go to `Repo View`, 
 * Choose the row (EQP Data) you'd like to put into your favorite Git repo
 * Right mouse click on the row, and apply `Takeout`, give a name to the folder 
