@@ -75,7 +75,7 @@ Since `backup` is nothing more than copying the directory connected to the runni
 
 ***
 #### What kind of EDMS data is stored in running containers ?
-It can be some data that the application needs during run-time. 
+It can be some data that the application needs during run-time. Not something of any interest to the end-user. 
 
 ***
 #### Is it possible to store `Mock EQP data` into EDMS ?
