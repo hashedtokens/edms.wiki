@@ -13,6 +13,15 @@ Yes, simply use `EDMS API`. It automates your testing or data collection pipelin
 
 ***
 
+#### How to create `EQP data` to be pushed to Git repos ?
+* Go to `Repo View`, 
+* Choose the row (EQP Data) you'd like to put into your favorite Git repo
+* Right mouse click on the row, and apply `Takeout`, give a name to the folder 
+* Go to the path `<your/host/path>/<edms-data>` to see the folder 
+* Copy the folder into your repository path
+
+***
+
 #### What is `EDMS API` and `RepoView Takeout` ?
 This is one of the superpowers of EDMS. It helps you move data from EDMS into any repository you like. 
 
