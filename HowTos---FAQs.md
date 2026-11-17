@@ -3,7 +3,8 @@ EDMS helps you do `magic` with your endpoints. In this page we'll discuss all th
 #### What is the expansion for `EQP` ?
 * `E`: Endpoint
 * `Q`: ReQuest, 
-* `P`: ResPonse. 
+* `P`: ResPonse
+ 
 It's abbreviated this way because, every endpoint is linked to multiple QP pairs
 
 ***
