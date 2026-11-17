@@ -19,7 +19,7 @@ Yes, simply apply Export from your source, which is laptop in this case. Then, p
 
 ***
 #### Does EDMS have a dedicated `Backup` option ?
-Since `backup` is nothing more than copying the directory to another EDMS instance, no additional setup has been necessary ?
+Since `backup` is nothing more than copying the directory connected to the running container to another EDMS instance, no additional procedure has been setup
 
 
 ***
