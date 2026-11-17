@@ -10,6 +10,18 @@ This is one of the superpowers of EDMS. It helps you move data from EDMS into an
 
 ***
 
-
 #### Can I move data from EDMS running on my laptop into my desktop EDMS ?
 Yes, simply apply Export from your source, which is laptop in this case. Then, place the data into the destination EDMS instance. 
+
+***
+#### What's the difference between `EDMS databackup` and `Import/Export` ?
+`Backup` refers to copying your entire storage directory of EDMS application from one machine to another.`Import/Export` helps you transfer specific data from one EDMS instance to another. 
+
+***
+#### Does EDMS have a dedicated `Backup` option ?
+Since `backup` is nothing more than copying the directory to another EDMS instance, no additional setup has been necessary ?
+
+
+***
+#### What kind of EDMS data is stored in container ?
+It can be some data that the application needs during run-time. 
