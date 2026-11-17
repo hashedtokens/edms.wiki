@@ -8,6 +8,17 @@ EDMS helps you do `magic` with your endpoints. In this page we'll discuss all th
 It's abbreviated this way because, every endpoint is linked to multiple QP pairs
 
 ***
+#### What is `multiple EQP data` ?
+This is one of the core purposes for creating EDMS. A good example can illustrate the point better. Say, a user hits a `/login` endpoint. It can give different responses and take different inputs depending on who is signing in. It implies, the Request, and Response for the very same endpoint per CRUD operation is different. 
+
+Developers need to have this information in hand because they are writing logic where branching needs to be taken care of. 
+```
+if login.response = X: do f()
+if login.response and login.request = Y: do g() & h()
+```
+To handle this kind of situation, we need to _explicitly store the EQP data_ for the same endpoint. EDMS ensures this is possible. 
+
+***
 #### Is there any limit to the amount of EQP data that EDMS can handle ?
 No, you can save as much as your storage device permits. 
 
