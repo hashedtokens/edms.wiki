@@ -8,7 +8,7 @@ It has the following entries in the Menu bar segmented by their functionality. _
 * **Web View** : Hosting endpoint data plays an important role in sharing EQP data with the public or even between teams internal to an organization
 * **Import/Export** : EDMS data can be taken out or imported from elsewhere to be added into another EDMS instance. 
 
-### Takeout vs Import/Export
+## Takeout vs Import/Export
 Simply put, the data formats are different. The data generated via `takeout` is ready to be used for Web hosting and Git Repository purposes. It's a one way operation. But, `import/export` data is for another EDMS instance. So, they can be converted into _Collections_ if need be. 
 
 ## Common functionality
@@ -20,4 +20,6 @@ Ops like `Adding, Deleting, Merging` can be done at two levels via _Tags_
 * _EQP Tags_ - data associated with several tags can be combined by filtering out the tags
 * _List Level Tags_ - higher level lists containing EQP data within them 
 
+## Merging Ops 
+A very powerful feature offered by EDMS where the data from any listview (collections, repoview, webview) can be merged at any level of granularity. This is something much needed in a team setting where a bunch of folks are working on a variety of endpoint collections, but want to combine them in all possible creative ways. Let's take a variety of scenarios. 
 
