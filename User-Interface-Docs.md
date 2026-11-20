@@ -23,7 +23,7 @@ Ops like `Adding, Deleting, Merging` can be done at two levels via _Tags_
 ## Merging Ops 
 A very `powerful feature` offered by EDMS where the data from any listview (collections, repoview, webview) can be merged at any level of granularity. This is something much needed in a `team setting` where a bunch of folks are working on a variety of endpoint collections, but want to combine them in all possible creative ways. Let's take a variety of scenarios. 
 
-Say, we have three team members 
+Say, we have following team members 
 * Intern (I)
 * Team Lead (TL)
 * Product Manager (PM)
