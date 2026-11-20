@@ -21,5 +21,21 @@ Ops like `Adding, Deleting, Merging` can be done at two levels via _Tags_
 * _List Level Tags_ - higher level lists containing EQP data within them 
 
 ## Merging Ops 
-A very powerful feature offered by EDMS where the data from any listview (collections, repoview, webview) can be merged at any level of granularity. This is something much needed in a team setting where a bunch of folks are working on a variety of endpoint collections, but want to combine them in all possible creative ways. Let's take a variety of scenarios. 
+A very `powerful feature` offered by EDMS where the data from any listview (collections, repoview, webview) can be merged at any level of granularity. This is something much needed in a `team setting` where a bunch of folks are working on a variety of endpoint collections, but want to combine them in all possible creative ways. Let's take a variety of scenarios. 
+
+Say, we have three team members 
+* Intern (I)
+* Team Lead (TL)
+* Product Manager (PM)
+* Senior Developer (SD)
+
+**Team Setting**
+PM is working on a couple of products (P1,P2) with say 500 endpoints, but has a bunch of endpoints into at least 10 different collections (Cm, m=1,2,3.,10) for whatever way they are organized. The TL is handling say 6 Collections (Cp). Now, if the TL needs to share C5, C1 with the SD to assign a fun project for (I) just to modify like 10 or so endpoints. 
+
+Let's see how EDMS facilitates this process effortlessly
+* `Distribute` the endpoints for modifying the underlying logic - SD simply clone the collections, label them as `intern:v0`. Now, the (I) completes the task and shares the collections. 
+* `Version` the EQP data into different collections - SD picks them up and labels TL, adds tags like `approved:v1.1`,`rejected:v2.1`
+* `Merge` the endpoints - PM takes them, and merges them as a label `approved-P1`, and tags like `v1.1`
+
+Merging helps PM handle versioning effortlessly without having to modify the actual endpoints in the code. Because only QP data gets modified, it's just done with a couple of clicks. Thus, EDMS facilitates organizing, and iterating EQP data effortlessly. 
 
