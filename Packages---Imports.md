@@ -7,3 +7,5 @@ Importing EDMS package per programming language and using it in your Application
 # Golang
 
 # TypeScript
+
+# Rust
